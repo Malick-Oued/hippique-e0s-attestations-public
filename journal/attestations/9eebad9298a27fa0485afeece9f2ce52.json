@@ -1,0 +1,23 @@
+{
+ "ATTESTATION_ID": "9eebad9298a27fa0485afeece9f2ce52",
+ "AUTHORITY_ROLE": "AUTHORITY",
+ "ENGINE_VERSION": {
+  "models": [
+   "MARKET_V0@E0_V0.1",
+   "NUM_V0@E0_V0.1",
+   "PERF_V0@E0_V0.1"
+  ],
+  "rules_version": "E0_V0.1",
+  "ruleset_sha256": "8baa23fc23d847895b651ac70dedfdcd8ebed8692542ab03f6d9b242b699b0e9",
+  "ruleset_version": "E0_V0.6"
+ },
+ "INPUT_HASH": {
+  "INPUT_CONTENT_FINGERPRINT": "4083b3fb877dbe6a6a77e62de1f32a2d6614136344824f56a40e3e26bd027a8b",
+  "INPUT_FINGERPRINT": "a8b2d8e9818bde04df7ad3c46106938a6b24543679df27de31544dfc7480c24f"
+ },
+ "OUTPUT_HASH": {
+  "PREDICTION_SHA256": "e40fc621e0734302de0748bccf3f88fdc062cfd5acbcb51a63ffad1fee604ae8"
+ },
+ "SERVER_TIMESTAMP": "2026-12-12T13:45:20.792731Z",
+ "schema": "HIPPIQUE_E0_ATTESTATION_V3"
+}
